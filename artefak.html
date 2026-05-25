@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artefak Pembelajaran | E-Portofolio PPG Calon Guru</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,900;1,800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="CSS/artefak.css" />
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon" />
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="nav-left">
+          <img src="logo.png" alt="Logo Universitas" class="univ-logo-img" />
+          <span class="brand-name"> E-Portofolio <span class="highlight">PPG.</span> </span>
+        </a>
+
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+
+        <nav class="nav-links" id="nav-links">
+          <a href="index.html" class="nav-item">Beranda</a>
+
+          <div class="dropdown">
+            <button class="dropbtn nav-item">
+              E-Portofolio 1
+              <i class="fa-solid fa-chevron-down text-accent"></i>
+            </button>
+            <div class="dropdown-content">
+              <a href="profil.html"><i class="fa-solid fa-user-tie"></i> Profil Mahasiswa</a>
+              <a href="artefak.html" class="active-sub"><i class="fa-solid fa-cube"></i> Artefak Produk</a>
+              <a href="penilaian.html"><i class="fa-solid fa-id-card-clip"></i> Penilaian GP</a>
+              <a href="modelguru.html"><i class="fa-solid fa-chalkboard-user"></i> Model Guru</a>
+            </div>
+          </div>
+
+          <div class="dropdown">
+            <button class="dropbtn nav-item">
+              E-Portofolio 2
+              <i class="fa-solid fa-chevron-down text-accent"></i>
+            </button>
+            <div class="dropdown-content">
+              <a href="refleksi.html"><i class="fa-solid fa-brain"></i> Refleksi Akhir</a>
+              <a href="filosofi.html"><i class="fa-solid fa-graduation-cap"></i> Filosofi Mengajar</a>
+            </div>
+          </div>
+
+          <a href="dokumentasi.html" class="nav-item">Dokumentasi</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="artefak-main">
+      <section class="hero-artefak">
+        <div class="container text-center">
+          <div class="tagline reveal"><i class="fa-solid fa-layer-group text-accent"></i> Ruang Karya E-Portofolio 1</div>
+          <h1 class="hero-title reveal" style="transition-delay: 0.1s">
+            Artefak &
+            <span class="text-glow text-accent">Perangkat Pembelajaran</span>
+          </h1>
+          <p class="hero-desc mx-auto reveal" style="transition-delay: 0.2s">Eksplorasi dokumen rancangan pembelajaran PJOK beserta analisis reflektif mengenai kendala, landasan teori, faktor keberhasilan, dan adaptabilitas ruang kelas.</p>
+        </div>
+      </section>
+
+      <section class="document-section reveal">
+        <div class="container">
+          <div class="doc-identity-bar glassmorphism">
+            <div class="identity-item">
+              <i class="fa-solid fa-chalkboard-user"></i>
+              <div>
+                <label>Penyusun</label>
+                <h4>Panji Agung Nugroho, S.Pd</h4>
+              </div>
+            </div>
+            <div class="identity-item">
+              <i class="fa-solid fa-book text-accent"></i>
+              <div>
+                <label>Mata Pelajaran</label>
+                <h4>PJOK</h4>
+              </div>
+            </div>
+            <div class="identity-item">
+              <i class="fa-solid fa-school text-accent"></i>
+              <div>
+                <label>Sekolah Mitra (PPL)</label>
+                <h4>SMK Negeri 3 Yogyakarta</h4>
+              </div>
+            </div>
+            <div class="identity-item">
+              <i class="fa-solid fa-users-viewfinder text-accent"></i>
+              <div>
+                <label>Fase / Kelas</label>
+                <h4>Fase E / Kelas X</h4>
+              </div>
+            </div>
+          </div>
+
+          <div class="pdf-tabs-container">
+            <div class="tab-buttons">
+              <button class="tab-btn active" onclick="openPdfTab(event, 'tab-modul')"><i class="fa-solid fa-book-open"></i> Modul Ajar</button>
+              <button class="tab-btn" onclick="openPdfTab(event, 'tab-lkpd')"><i class="fa-solid fa-clipboard-list"></i> LKPD</button>
+              <button class="tab-btn" onclick="openPdfTab(event, 'tab-rubrik')"><i class="fa-solid fa-spell-check"></i> Observasi</button>
+            </div>
+
+            <div id="tab-modul" class="tab-content active">
+              <div class="pdf-wrapper">
+                <iframe src="Dokumen/Modul Ajar Voli Siklus 1.pdf" title="Modul Ajar Voli Siklus 1" loading="lazy"></iframe>
+              </div>
+              <div class="doc-actions">
+                <a href="Dokumen/Modul Ajar Voli Siklus 1.pdf" target="_blank" class="btn-primary"> <i class="fa-solid fa-up-right-from-square"></i> Layar Penuh </a>
+                <a href="Dokumen/Modul Ajar Voli Siklus 1.pdf" download="Modul_Ajar_Voli_Siklus_1.pdf" class="btn-outline"> <i class="fa-solid fa-download"></i> Unduh Modul </a>
+              </div>
+
+              <div class="pdf-wrapper" style="margin-top: 70px">
+                <iframe src="Dokumen/Modul Ajar Voli Siklus 2.pdf" title="Modul Ajar Voli Siklus 2" loading="lazy"></iframe>
+              </div>
+              <div class="doc-actions">
+                <a href="Dokumen/Modul Ajar Voli Siklus 2.pdf" target="_blank" class="btn-primary"> <i class="fa-solid fa-up-right-from-square"></i> Layar Penuh </a>
+                <a href="Dokumen/Modul Ajar Voli Siklus 2.pdf" download="Modul_Ajar_Voli_Siklus_2.pdf" class="btn-outline"> <i class="fa-solid fa-download"></i> Unduh Modul </a>
+              </div>
+
+              <div class="pdf-wrapper" style="margin-top: 70px">
+                <iframe src="Dokumen/Modul Ajar Voli Siklus 3.pdf" title="Modul Ajar Voli Siklus 3" loading="lazy"></iframe>
+              </div>
+              <div class="doc-actions">
+                <a href="Dokumen/Modul Ajar Voli Siklus 3.pdf" target="_blank" class="btn-primary"> <i class="fa-solid fa-up-right-from-square"></i> Layar Penuh </a>
+                <a href="Dokumen/Modul Ajar Voli Siklus 3.pdf" download="Modul_Ajar_Voli_Siklus_3.pdf" class="btn-outline"> <i class="fa-solid fa-download"></i> Unduh Modul </a>
+              </div>
+            </div>
+
+            <div id="tab-lkpd" class="tab-content">
+              <div class="pdf-wrapper">
+                <iframe src="Dokumen/LKPD Voli .pdf" title="LKPD Voli" loading="lazy"></iframe>
+              </div>
+              <div class="doc-actions">
+                <a href="Dokumen/LKPD Voli .pdf" target="_blank" class="btn-primary"> <i class="fa-solid fa-up-right-from-square"></i> Layar Penuh </a>
+                <a href="Dokumen/LKPD Voli .pdf" download="LKPD_Voli.pdf" class="btn-outline"> <i class="fa-solid fa-download"></i> Unduh LKPD </a>
+              </div>
+            </div>
+
+            <div id="tab-rubrik" class="tab-content">
+              <div class="pdf-wrapper">
+                <iframe src="Dokumen/Observasi2.pdf" title="Observasi Lingkungan Belajar" loading="lazy"></iframe>
+              </div>
+              <div class="doc-actions">
+                <a href="Dokumen/Observasi2.pdf" target="_blank" class="btn-primary"> <i class="fa-solid fa-up-right-from-square"></i> Layar Penuh </a>
+                <a href="Dokumen/Observasi2.pdf" download="Observasi_Lingkungan_Belajar.pdf" class="btn-outline"> <i class="fa-solid fa-download"></i> Unduh Rubrik </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="analysis-zigzag-section section-padding">
+        <div class="container">
+          <div class="section-header text-center reveal">
+            <h2>Analisis & <span class="text-accent">Refleksi Artefak</span></h2>
+            <p>Tinjauan analitis mendalam dari 4 aspek esensial selama penyusunan dan implementasi produk.</p>
+          </div>
+
+          <div class="zigzag-row reveal">
+            <div class="zigzag-visual">
+              <div class="visual-card">
+                <i class="fa-solid fa-triangle-exclamation big-icon text-accent"></i>
+                <div class="card-decor"></div>
+              </div>
+            </div>
+            <div class="zigzag-content" style="margin-top: 100px">
+              <div class="zz-number text-accent">A</div>
+              <h3>Kendala Penyusunan</h3>
+              <p>
+                Selama menyusun produk pembelajaran, bagian yang paling menantang buat saya adalah menyusun rubrik penilaian yang benar-benar komprehensif dalam PJOK. Soalnya, yang dinilai bukan cuma kemampuan teknik peserta didik, tapi
+                juga sikap, kerja sama, sportivitas, sampai proses mereka selama belajar. Kadang cukup sulit menentukan indikator yang jelas dan tetap mudah digunakan saat pembelajaran praktik berlangsung di lapangan yang situasinya cukup
+                aktif dan dinamis.
+              </p>
+            </div>
+          </div>
+
+          <div class="zigzag-row reverse reveal">
+            <div class="zigzag-visual">
+              <div class="visual-card">
+                <i class="fa-solid fa-brain big-icon text-accent"></i>
+                <div class="card-decor"></div>
+              </div>
+            </div>
+            <div class="zigzag-content">
+              <div class="zz-number text-accent">B</div>
+              <h3>Teori & Konsep Pedagogi</h3>
+              <p>
+                Dalam penyusunan produk pembelajaran ini, saya menggunakan konsep pembelajaran mendalam dalam PJOK. Jadi pembelajaran tidak hanya fokus pada peserta didik bisa melakukan gerakan dengan benar, tetapi juga bagaimana mereka
+                memahami makna dari aktivitas yang dilakukan, belajar bekerja sama, berani mencoba, dan mampu merefleksikan pengalaman belajar mereka. Dengan pendekatan ini, pembelajaran terasa lebih hidup karena peserta didik diajak aktif
+                berpikir dan terlibat langsung dalam proses belajar.
+              </p>
+            </div>
+          </div>
+
+          <div class="zigzag-row reveal">
+            <div class="zigzag-visual">
+              <div class="visual-card">
+                <i class="fa-solid fa-ranking-star big-icon text-accent"></i>
+                <div class="card-decor"></div>
+              </div>
+            </div>
+            <div class="zigzag-content">
+              <div class="zz-number text-accent">C</div>
+              <h3>Faktor Keberhasilan</h3>
+              <p>
+                Salah satu faktor yang paling mendukung keberhasilan produk pembelajaran ini adalah antusiasme peserta didik yang cukup tinggi selama pembelajaran berlangsung. Saat peserta didik merasa pembelajaran menyenangkan, banyak
+                aktivitas praktik, dan diberi ruang untuk aktif bergerak maupun berdiskusi, mereka jadi lebih semangat mengikuti kegiatan. Suasana kelas yang santai dan tidak terlalu menekan juga membuat peserta didik lebih percaya diri
+                untuk mencoba tanpa takut salah.
+              </p>
+            </div>
+          </div>
+
+          <div class="zigzag-row reverse reveal">
+            <div class="zigzag-visual">
+              <div class="visual-card">
+                <i class="fa-solid fa-sliders big-icon text-accent"></i>
+                <div class="card-decor"></div>
+              </div>
+            </div>
+            <div class="zigzag-content">
+              <div class="zz-number text-accent">D</div>
+              <h3>Adaptabilitas & Perubahan</h3>
+              <p>
+                Dalam penerapannya, beberapa bagian pembelajaran tentu perlu disesuaikan dengan kondisi kelas yang berbeda. Misalnya dari tingkat kesulitan aktivitas, metode pembelajaran, sampai bentuk permainan yang digunakan. Kalau
+                kondisi kelas kurang kondusif atau kemampuan dasar peserta didik masih rendah, aktivitas dibuat lebih sederhana dan bertahap. Sebaliknya, kalau peserta didiknya lebih aktif dan cepat memahami materi, pembelajaran bisa dibuat
+                lebih menantang supaya mereka tetap tertarik dan tidak mudah bosan.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <img src="logo.png" alt="UNY" class="univ-logo-img" />
+            <span>PPG <span class="text-accent">UNY</span></span>
+          </div>
+          <p class="brand-desc">Portal resmi rekaman jejak akademik dan profesional mahasiswa PPG Prajabatan rumpun Pendidikan Jasmani, Olahraga, dan Kesehatan.</p>
+          <div class="social-box">
+            <a href="https://www.instagram.com/panjxy_/" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="mailto:Panjiagn12@gmail.com" class="social-link"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links-group">
+          <h3>E-Portofolio 1</h3>
+          <ul>
+            <li>
+              <a href="profil.html"><i class="fa-solid fa-chevron-right"></i> Profil Saya</a>
+            </li>
+            <li>
+              <a href="artefak.html"><i class="fa-solid fa-chevron-right"></i> Artefak Produk</a>
+            </li>
+            <li>
+              <a href="penilaian.html"><i class="fa-solid fa-chevron-right"></i> Penilaian GP</a>
+            </li>
+            <li>
+              <a href="model.html"><i class="fa-solid fa-chevron-right"></i> Model Guru</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h3>E-Portofolio 2</h3>
+          <ul>
+            <li>
+              <a href="refleksi.html"><i class="fa-solid fa-chevron-right"></i> Refleksi PPL</a>
+            </li>
+            <li>
+              <a href="filosofi.html"><i class="fa-solid fa-chevron-right"></i> Filosofi Mengajar</a>
+            </li>
+            <li>
+              <a href="dokumentasi.html"><i class="fa-solid fa-chevron-right"></i> Dokumentasi</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h3>Hubungi Pengembang</h3>
+          <p>Kirim pesan cepat atau tanggapan terkait sistem portofolio ini.</p>
+          <div class="input-group">
+            <input type="email" placeholder="Email Anda..." />
+            <button type="button">
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 E-Portofolio Panji Agung Nugroho. Seluruh Hak Cipta Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script>
+      // 1. Logika Tab Interaktif untuk PDF
+      function openPdfTab(evt, tabName) {
+        var i, tabcontent, tablinks;
+
+        // Sembunyikan semua konten
+        tabcontent = document.getElementsByClassName("tab-content");
+        for (i = 0; i < tabcontent.length; i++) {
+          tabcontent[i].style.display = "none";
+          tabcontent[i].classList.remove("active");
+        }
+
+        // Buang kelas aktif dari semua tombol
+        tablinks = document.getElementsByClassName("tab-btn");
+        for (i = 0; i < tablinks.length; i++) {
+          tablinks[i].classList.remove("active");
+        }
+
+        // Tampilkan konten yang dipilih dan beri animasi
+        document.getElementById(tabName).style.display = "block";
+        setTimeout(() => document.getElementById(tabName).classList.add("active"), 10);
+        evt.currentTarget.classList.add("active");
+      }
+      // Pastikan tab pertama terlihat
+      document.getElementById("tab-modul").style.display = "block";
+
+      // 2. Scroll Effect Navbar
+      window.addEventListener("scroll", function () {
+        const navbar = document.getElementById("navbar");
+        if (window.scrollY > 40) {
+          navbar.classList.add("navbar-scrolled");
+        } else {
+          navbar.classList.remove("navbar-scrolled");
+        }
+      });
+
+      // 3. Hamburger Menu Responsif
+      const hamburger = document.getElementById("hamburger");
+      const navLinks = document.getElementById("nav-links");
+      hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        navLinks.classList.toggle("active");
+      });
+
+      // 4. Smooth Entrance Scroll Reveal
+      function scrollReveal() {
+        const reveals = document.querySelectorAll(".reveal");
+        reveals.forEach((element) => {
+          const windowHeight = window.innerHeight;
+          const elementTop = element.getBoundingClientRect().top;
+          const elementVisible = 100;
+          if (elementTop < windowHeight - elementVisible) {
+            element.classList.add("active");
+          }
+        });
+      }
+      window.addEventListener("scroll", scrollReveal);
+      scrollReveal();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Refleksi Akhir | E-Portofolio PPG Calon Guru</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,900;1,800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="CSS/refleksi.css" />
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon" />
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="nav-left">
+          <img src="logo.png" alt="Logo Universitas" class="univ-logo-img" />
+          <span class="brand-name"> E-Portofolio <span class="highlight">PPG.</span> </span>
+        </a>
+
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+
+        <nav class="nav-links" id="nav-links">
+          <a href="index.html" class="nav-item">Beranda</a>
+
+          <div class="dropdown">
+            <button class="dropbtn nav-item">
+              E-Portofolio 1
+              <i class="fa-solid fa-chevron-down text-accent"></i>
+            </button>
+            <div class="dropdown-content">
+              <a href="profil.html"><i class="fa-solid fa-user-tie"></i> Profil Mahasiswa</a>
+              <a href="artefak.html"><i class="fa-solid fa-cube"></i> Artefak Produk</a>
+              <a href="penilaian.html"><i class="fa-solid fa-id-card-clip"></i> Penilaian GP</a>
+              <a href="modelguru.html"><i class="fa-solid fa-chalkboard-user"></i> Model Guru</a>
+            </div>
+          </div>
+
+          <div class="dropdown">
+            <button class="dropbtn nav-item">
+              E-Portofolio 2
+              <i class="fa-solid fa-chevron-down text-accent"></i>
+            </button>
+            <div class="dropdown-content">
+              <a href="refleksi.html" class="active-sub"><i class="fa-solid fa-brain"></i> Refleksi Akhir</a>
+              <a href="filosofi.html"><i class="fa-solid fa-graduation-cap"></i> Filosofi Mengajar</a>
+            </div>
+          </div>
+
+          <a href="dokumentasi.html" class="nav-item">Dokumentasi</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="refleksi-main">
+      <!-- Hero Section (tetap) -->
+      <section class="hero-refleksi section-padding">
+        <div class="container text-center relative-z">
+          <div class="tagline reveal"><i class="fa-solid fa-brain text-accent"></i> Metakognisi &amp; Evaluasi Diri</div>
+          <h1 class="hero-title reveal" style="transition-delay: 0.1s">
+            Refleksi Akhir
+            <span class="text-glow text-accent">Pembelajaran</span>
+          </h1>
+          <p class="hero-desc mx-auto reveal" style="transition-delay: 0.2s">
+            Rekam jejak analisis kritis, dinamika emosional, dan transformasi pedagogis yang saya alami selama melaksanakan Praktik Pengalaman Lapangan (PPL) dalam menemukan jati diri sebagai pendidik PJOK profesional.
+          </p>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION REFLEKSI DUA KOLOM (Mirip Framework 4F) ==================== -->
+      <section class="framework-section section-padding" style="padding-top: 0">
+        <div class="container">
+          <div class="ref-grid">
+            <!-- Kolom Kiri: Intisari Refleksi -->
+            <div class="summary-panel glassmorphism reveal">
+              <div class="summary-icon-box">
+                <i class="fa-solid fa-quote-left text-accent"></i>
+              </div>
+              <h3>Intisari Perjalanan</h3>
+              <div class="title-line"></div>
+              <p class="summary-text">
+                "Dari tahap orientasi hingga praktik terbimbing, saya menemukan bahwa menjadi guru PJOK bukan sekadar mengajarkan gerak, melainkan membangun kepercayaan diri, kreativitas, dan ketulusan dalam membimbing setiap peserta
+                didik."
+              </p>
+              <div class="summary-bg-glow"></div>
+            </div>
+
+            <!-- Kolom Kanan: Tiga Pilar Refleksi (Interaktif) -->
+            <div class="stages-panel reveal" style="transition-delay: 0.1s">
+              <div class="section-header" style="text-align: left; margin-bottom: 30px">
+                <h2>Tiga Pilar <span class="text-accent">Refleksi PPL</span></h2>
+                <p>Klik setiap pilar untuk mengeksplorasi pembelajaran, tantangan, dan umpan balik yang saya dapatkan.</p>
+              </div>
+
+              <div class="stages-list">
+                <!-- Pilar 1: Apa yang Telah Saya Pelajari -->
+                <div class="stage-item glassmorphism hover-border" id="stage1">
+                  <div class="stage-number">01</div>
+                  <div class="stage-content">
+                    <div class="stage-header" data-target="detail1">
+                      <h4><i class="fa-solid fa-seedling"></i> Tahapan &amp; Pembelajaran</h4>
+                      <span class="toggle-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                    </div>
+                    <p class="stage-preview">Melalui orientasi, observasi, asistensi, dan praktik terbimbing, saya belajar bahwa mengajar adalah proses membimbing dan memahami karakter peserta didik...</p>
+                    <div class="stage-detail" id="detail1">
+                      <p>
+                        Selama mengikuti PPL Terbimbing, saya mendapatkan banyak pengalaman dan pembelajaran yang sangat berarti sebagai calon guru PJOK. Pada tahap <strong>orientasi</strong>, saya belajar memahami budaya sekolah, karakter
+                        peserta didik, administrasi pembelajaran, serta bagaimana guru membangun komunikasi dan suasana belajar di lingkungan sekolah.
+                      </p>
+                      <p>
+                        Kemudian pada tahap <strong>observasi</strong>, saya belajar mengamati secara langsung cara guru mengelola kelas, menyampaikan materi, menggunakan metode pembelajaran, hingga melakukan asesmen kepada peserta didik.
+                        Dari tahap <strong>asistensi</strong>, saya mulai memahami bagaimana membantu guru dalam menyiapkan perangkat pembelajaran, mendampingi peserta didik saat praktik, dan menyesuaikan pembelajaran dengan kondisi kelas.
+                      </p>
+                      <p>
+                        Sementara pada tahap <strong>praktik pembelajaran terbimbing</strong>, saya belajar bagaimana menjadi guru secara langsung, mulai dari membuka pembelajaran, mengelola aktivitas peserta didik, memberikan motivasi,
+                        melakukan refleksi, hingga mengevaluasi proses pembelajaran. Dari seluruh tahapan tersebut, saya semakin memahami bahwa menjadi guru bukan hanya tentang menyampaikan materi, tetapi juga tentang membimbing, memahami
+                        karakter peserta didik, dan menciptakan pembelajaran yang bermakna.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Pilar 2: Pengalaman Menantang dan Solusi -->
+                <div class="stage-item glassmorphism hover-border" id="stage2">
+                  <div class="stage-number">02</div>
+                  <div class="stage-content">
+                    <div class="stage-header" data-target="detail2">
+                      <h4><i class="fa-solid fa-mountain"></i> Tantangan &amp; Solusi</h4>
+                      <span class="toggle-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                    </div>
+                    <p class="stage-preview">Mengelola keberagaman peserta didik dan menyusun asesmen komprehensif menjadi tantangan yang akhirnya memperkuat kreativitas serta kepekaan saya...</p>
+                    <div class="stage-detail" id="detail2">
+                      <p>
+                        Selama pelaksanaan PPL Terbimbing, ada beberapa pengalaman yang cukup menantang bagi saya, terutama saat mengelola kelas dan menyusun asesmen pembelajaran PJOK yang komprehensif. Dalam pembelajaran praktik, tidak
+                        semua peserta didik memiliki kemampuan, motivasi, dan karakter yang sama sehingga saya sempat kesulitan mengondisikan kelas agar tetap aktif dan kondusif.
+                      </p>
+                      <p>
+                        Selain itu, saya juga merasa tertantang ketika harus melakukan penilaian yang tidak hanya fokus pada keterampilan gerak, tetapi juga aspek sikap, kerja sama, dan proses belajar peserta didik. Untuk mengatasi hal
+                        tersebut, saya mencoba menggunakan pendekatan yang lebih fleksibel dan komunikatif, seperti memberikan variasi aktivitas, membangun suasana belajar yang menyenangkan, serta memberikan umpan balik positif agar peserta
+                        didik lebih percaya diri.
+                      </p>
+                      <p>
+                        Saya juga belajar menyusun rubrik penilaian yang lebih sederhana namun tetap mencakup aspek penting dalam pembelajaran PJOK. Tantangan ini justru memperkuat kreativitas dan kepekaan saya terhadap kebutuhan individual
+                        siswa.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Pilar 3: Umpan Balik untuk PPL Mandiri -->
+                <div class="stage-item glassmorphism hover-border" id="stage3">
+                  <div class="stage-number">03</div>
+                  <div class="stage-content">
+                    <div class="stage-header" data-target="detail3">
+                      <h4><i class="fa-solid fa-comments"></i> Umpan Balik Menuju Mandiri</h4>
+                      <span class="toggle-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                    </div>
+                    <p class="stage-preview">Saran untuk lebih percaya diri, variasi metode, asesmen autentik, dan refleksi rutin menjadi bekal berharga dalam mempersiapkan PPL Mandiri berikutnya...</p>
+                    <div class="stage-detail" id="detail3">
+                      <p>
+                        Dalam diskusi refleksi akhir, saya mendapatkan beberapa umpan balik dan saran konstruktif yang sangat membantu sebagai bekal menuju PPL Mandiri. Salah satu saran yang diberikan adalah agar saya lebih percaya diri
+                        saat memimpin pembelajaran dan lebih tegas dalam mengelola kelas.
+                      </p>
+                      <p>
+                        Selain itu, saya juga disarankan untuk lebih memvariasikan metode pembelajaran agar peserta didik tidak mudah bosan dan tetap antusias selama kegiatan berlangsung. Pada aspek asesmen, saya mendapat masukan untuk
+                        lebih mengembangkan penilaian autentik yang mampu menilai proses, keterampilan, dan sikap peserta didik secara seimbang.
+                      </p>
+                      <p>
+                        Saya juga diminta untuk lebih aktif melakukan refleksi setelah pembelajaran agar dapat mengetahui kekurangan dan memperbaiki strategi pembelajaran pada pertemuan berikutnya. Umpan balik tersebut menjadi motivasi bagi
+                        saya untuk terus belajar dan mempersiapkan diri lebih baik dalam menghadapi tahap PPL Mandiri nantinya.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <img src="logo.png" alt="UNY" class="univ-logo-img" />
+            <span>PPG <span class="text-accent">UNY</span></span>
+          </div>
+          <p class="brand-desc">Portal resmi rekaman jejak akademik dan profesional mahasiswa PPG Prajabatan rumpun Pendidikan Jasmani, Olahraga, dan Kesehatan.</p>
+          <div class="social-box">
+            <a href="https://www.instagram.com/panjxy_/" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="mailto:Panjiagn12@gmail.com" class="social-link"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links-group">
+          <h3>E-Portofolio 1</h3>
+          <ul>
+            <li>
+              <a href="profil.html"><i class="fa-solid fa-chevron-right"></i> Profil Saya</a>
+            </li>
+            <li>
+              <a href="artefak.html"><i class="fa-solid fa-chevron-right"></i> Artefak Produk</a>
+            </li>
+            <li>
+              <a href="penilaian.html"><i class="fa-solid fa-chevron-right"></i> Penilaian GP</a>
+            </li>
+            <li>
+              <a href="model.html"><i class="fa-solid fa-chevron-right"></i> Model Guru</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h3>E-Portofolio 2</h3>
+          <ul>
+            <li>
+              <a href="refleksi.html"><i class="fa-solid fa-chevron-right"></i> Refleksi PPL</a>
+            </li>
+            <li>
+              <a href="filosofi.html"><i class="fa-solid fa-chevron-right"></i> Filosofi Mengajar</a>
+            </li>
+            <li>
+              <a href="dokumentasi.html"><i class="fa-solid fa-chevron-right"></i> Dokumentasi</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h3>Hubungi Pengembang</h3>
+          <p>Kirim pesan cepat atau tanggapan terkait sistem portofolio ini.</p>
+          <div class="input-group">
+            <input type="email" placeholder="Email Anda..." />
+            <button type="button">
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 E-Portofolio Panji Agung Nugroho. Seluruh Hak Cipta Dilindungi.</p>
+      </div>
+    </footer>
+
+    <script>
+      // 1. Scroll Effect Navbar
+      window.addEventListener("scroll", function () {
+        const navbar = document.getElementById("navbar");
+        if (window.scrollY > 40) {
+          navbar.classList.add("navbar-scrolled");
+        } else {
+          navbar.classList.remove("navbar-scrolled");
+        }
+      });
+
+      // 2. Hamburger Menu Responsif
+      const hamburger = document.getElementById("hamburger");
+      const navLinks = document.getElementById("nav-links");
+      hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        navLinks.classList.toggle("active");
+      });
+
+      // 3. Smooth Entrance Scroll Reveal
+      function scrollReveal() {
+        const reveals = document.querySelectorAll(".reveal");
+        reveals.forEach((element) => {
+          const windowHeight = window.innerHeight;
+          const elementTop = element.getBoundingClientRect().top;
+          const elementVisible = 100;
+          if (elementTop < windowHeight - elementVisible) {
+            element.classList.add("active");
+          }
+        });
+      }
+      window.addEventListener("scroll", scrollReveal);
+      scrollReveal();
+
+      // Toggle detail tahapan refleksi
+      document.querySelectorAll(".stage-header").forEach((header) => {
+        header.addEventListener("click", function () {
+          const stageItem = this.closest(".stage-item");
+          stageItem.classList.toggle("expanded");
+        });
+      });
+    </script>
+  </body>
+</html>
